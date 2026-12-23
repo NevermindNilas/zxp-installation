@@ -517,6 +517,10 @@ a:hover {
     font-size: 0.8rem;
 }
 
+.faq-answer code {
+    overflow-wrap: anywhere;
+}
+
 footer {
     background: rgba(15, 23, 42, 0.95);
     padding: 25px 30px;
